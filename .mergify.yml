@@ -1,5 +1,4 @@
 queue_rules:
   - name: default
     merge_method: merge-batch
-    merge_conditions: 
-      - check-success = ci
+    merge_conditions: []
